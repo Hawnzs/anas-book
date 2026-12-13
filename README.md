@@ -10,6 +10,8 @@ Honey-themed appointment book for Ana (nail tech), made for iPhone. A web app ad
 - `index.html`: the whole app (views: Week, Month, Clients, More; booking sheet; client sheet)
 - `sw.js`: offline cache. Bump `VERSION` when files change.
 - `manifest.webmanifest`, `icon-*.png`: Home Screen icon and name. `make_icons.py` redraws the icons.
+- `CLAUDE.md`: safety rules (never rename repo, never change storage key, migrations only).
+- `check.py`: safety check, runs as the pre-push hook (`.githooks/pre-push`, `git config core.hooksPath .githooks`; set this again after a fresh clone).
 
 ## Features
 

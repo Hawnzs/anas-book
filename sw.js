@@ -1,5 +1,5 @@
 // Offline cache for Ana's Book. Bump VERSION when files change.
-var VERSION = 'ana-book-v1';
+var VERSION = 'ana-book-v2';
 var FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', function (e) {
