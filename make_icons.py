@@ -30,7 +30,7 @@ def pot(size):
     # A on the label
     d.polygon([(512, 625), (585, 740), (555, 740), (512, 670), (469, 740), (439, 740)], fill="#4A2F17")
     d.rectangle((480, 700, 544, 718), fill="#4A2F17")
-    return img.resize((size, size), Image.LANCZOS)
+    return img.resize((size, size), Image.Resampling.LANCZOS)
 
 
 for n in (180, 192, 512):
